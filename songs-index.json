@@ -1,0 +1,20 @@
+[
+  {
+    "id": "wish-you-were-here",
+    "title": "Wish You Were Here",
+    "author": "Pink Floyd",
+    "status": "учу",
+    "hasChords": true,
+    "dueAt": "2025-10-02",
+    "path": "/songs/with-you-were-here.md"
+  },
+  {
+    "id": "zombie",
+    "title": "Zombie",
+    "author": "The Cranberries",
+    "status": "знакомство",
+    "hasChords": true,
+    "dueAt": "",
+    "path": "/songs/zombie.md"
+  }
+]
