@@ -1,0 +1,22 @@
+{
+  "name": "onemoresong",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/build-songs-index.mjs && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "markdown-it": "^13.0.1",
+    "pinia": "^2.1.7",
+    "vue": "^3.4.0",
+    "vue-router": "^4.3.0",
+    "yaml": "^2.4.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "vite": "^5.0.0"
+  }
+}
